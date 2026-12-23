@@ -4,12 +4,12 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **14. 10. 2025**). Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 1. 2027**). Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027 (zákon č. 326/2026 Z. z.); prepracované boli ustanovenia § 48 a § 73. K dátumu aktualizácie nebolo na Slov-Lexe zverejnené žiadne neskoršie (budúce) znenie. Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
 
 ## Základné údaje
 
 - **Číslo:** 364/2004 Z. z., **Účinnosť od:** 1. januára 2004
-- **Konsolidované znenie k:** 14. 10. 2025, **Zdroj:** [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2004/364/20251014.html)
+- **Konsolidované znenie k:** 1. 1. 2027, **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2004/364/20270101.html)
 
 ## Metóda
 
